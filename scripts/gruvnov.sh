@@ -182,6 +182,7 @@ fi
 tmux set-window-option -ga window-status-current-format "$(padding "$padding")"
 tmux set-window-option -ga window-status-current-format "$pane"
 tmux set-window-option -ga window-status-current-format "$(padding "$padding")"
+tmux set-window-option -ga window-status-current-style "nounderscore"
 
 if [ "$nerdfonts" = true ]; then
   tmux set-window-option -ga window-status-current-format "#[fg=${status_style_active_bg},bg=${status_style_bg}]"
